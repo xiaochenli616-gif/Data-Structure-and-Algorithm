@@ -7,7 +7,7 @@ class stack:
         if self.size == len(self.data):
             self.resize()
 
-        value = self.data[self.size]
+        self.data[self.size] = value
         self.size = self.size + 1
 
     def pop(self):
